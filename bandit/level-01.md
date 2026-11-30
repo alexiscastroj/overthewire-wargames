@@ -12,7 +12,8 @@ The password for bandit2 is stored in a file named - inside the home directory.Â
 ##### â—ˆ EXECUTION
 
 `ls`
-`cat` -
+
+`cat` 
 
 it results to read from standard input so the correct command is to use `./filename`
 
