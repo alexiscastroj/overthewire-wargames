@@ -8,9 +8,7 @@ Per OverTheWire rules, **all level passwords are sealed away (omitted)**. These 
 
 #### ✦ Progress ✦
 
-  **Bandit (Linux & Networking):** Level 0 / 34 — ./bandit/ 
-
-  * *Tools:* 
+  **Bandit (Linux & Networking):** Level 16 / 34
 
 #### ✦ Entry Format ✦ 
 
