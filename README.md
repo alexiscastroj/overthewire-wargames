@@ -12,7 +12,7 @@ Per OverTheWire rules, **all level passwords are sealed away (omitted)**. These 
 
 #### ✦ Entry Format ✦ 
 
-Each level log covers four things: 
+Each level log covers three things: 
 
 1. **The Trial:** What the level asks you to do.
 2. **Tools:** The commands used.
