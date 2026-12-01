@@ -11,6 +11,10 @@ The password for bandit2 is stored in a file named - inside the home directory.Â
 
 ##### â—ˆ EXECUTION
 
+`ssh bandit1@bandit.labs.overthewire.org -p 2220`
+
+copy paste or type the password
+
 `ls`
 
 `cat` 
