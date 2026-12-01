@@ -17,4 +17,3 @@ Each level log covers four things: 
 1. **The Trial:** What the level asks you to do.
 2. **Tools:** The commands used.
 3. **The Path:** How and why the solution works.
-4. **Notes:** The main takeaway.
