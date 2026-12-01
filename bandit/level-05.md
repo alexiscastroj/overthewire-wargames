@@ -9,10 +9,12 @@ The password for the next level is stored in a file somewhere under the inhere d
 ##### ◈ COMMANDS
 
 * `ls` — List directory contents
-* `file` — Searches recursively and includes hidden files by default without needing extra flags
+* `find` — Searches recursively and includes hidden files by default without needing extra flags
 * `./*` — `./` points to the directory you are currently in. `*` is a wildcard meaning "everything here"
 * `cat` — Print file contents
 * `cd` — Change directory
+* `man` — manual for a specific command
+* `-size 1033c` — Matches files with an exact size of 1033 bytes `c`(stands for `bytes`)
 
 ##### ◈ EXECUTION
 
@@ -24,10 +26,8 @@ The password for the next level is stored in a file somewhere under the inhere d
 
 * `cd inhere`
 
-* `ls` lists multiple files and one of them contains the password.
+* `ls` lists multiple `maybehere` directories and inside are `files` and presumably `hidden files` that contains the password
 
-* `file ./*` Checks every item in the current directory at once and avoids any confusion since the filenames starts with a dash`-` so `file` won't mistake filenames like `-file00` for command-line flags.
+* `find ./* -size 1033c` Finds every output whose size matches `1033c` `c`(means `bytes`) including hidden files like `.file2`
 
-* Lists the `filenames` inside the `inhere` directory and checks what kind of data is inside a file and prints a short description of its type. After running `file ./*` we can see that only 3 files stand out and the rest are just labeled data. Among the three one is only labeled `ASCII text` so we check it out.
-
-* `cat ./-file07` *(Password omitted)*
+* `cat ./maybehere07/.file2` reads the file directly using its relative path `./maybehere07/.file2` *(Password omitted)*
