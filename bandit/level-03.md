@@ -7,7 +7,7 @@ The password for the next level is stored in a hidden file in the inhere directo
 * `ls` — List directory contents
 * `find` — Searches recursively and includes hidden files by default without needing extra flags
 * `cat` — Print file contents
-* `cd` - Change directory
+* `cd` — Change directory
 * `Tab` key — Automatically finishes typing command names, folder paths and filenames based on what exists. 
 
 ##### ◈ EXECUTION
