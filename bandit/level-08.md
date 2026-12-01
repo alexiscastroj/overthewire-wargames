@@ -16,9 +16,9 @@ The password for the next level is stored in the file data.txt and is the only l
 
 * `ctrl` + `shift` + `v` copy paste the password
 
-* `sort -u` floods with passwords
+* `sort -u` floods with passwords. NOTE: only spots adjacent duplicate lines
 
-* `uniq -u` also floods you with passwords
+* `uniq -u` also floods you with passwords. NOTE: keeps one copy of every distinct line including lines that appeared multiple times in the original file rather than only lines that occurred once
 
 * `man uniq` shows examples of how to use both `uniq` and `sort` with `|` to display only unique lines.
 
