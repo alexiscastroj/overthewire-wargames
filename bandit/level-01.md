@@ -11,16 +11,16 @@ The password for bandit2 is stored in a file named - inside the home directory.�
 
 ##### ◈ EXECUTION
 
-`ssh bandit1@bandit.labs.overthewire.org -p 2220`
+* `ssh bandit1@bandit.labs.overthewire.org -p 2220`
 
-copy paste or type the password
+* copy paste or type the password
 
-`ls`
+* `ls`
 
-`cat` 
+* `cat` 
 
-it results to read from standard input so the correct command is to use `./filename`
+* it results to read from standard input so the correct command is to use `./filename`
 
-`ctrl + c` to exit the stdin
+* `ctrl + c` to exit the stdin
 
-`cat ./-` — `./` basically tells `cat` to check the current directory first then reads the filename `-`  *(Password omitted)*
+* `cat ./-` — `./` basically tells `cat` to check the current directory first then reads the filename `-`  *(Password omitted)*
