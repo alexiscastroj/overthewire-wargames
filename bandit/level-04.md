@@ -11,7 +11,7 @@ The password for the next level is stored in the only human-readable file in the
 
 ##### ◈ EXECUTION
 
-* `ssh bandit3@bandit.labs.overthewire.org -p 2220`
+* `ssh bandit4@bandit.labs.overthewire.org -p 2220`
 
 * copy paste or type the password
 
