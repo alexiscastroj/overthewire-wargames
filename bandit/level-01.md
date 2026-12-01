@@ -19,7 +19,7 @@ The password for bandit2 is stored in a file named - inside the home directory.Â
 
 * `cat` 
 
-* it results to read from standard input so the correct command is to use `./filename`
+* it results to read from standard input so the correct command is to use `cat ./-`
 
 * `ctrl + c` to exit the stdin
 
