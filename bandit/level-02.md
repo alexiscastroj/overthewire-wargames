@@ -19,6 +19,4 @@ The password for the next level is stored in a file called --spaces in this file
 
 * `cat --spaces in this filename--` 
 
-* it results to an error because `--` looks like a command-line option and is commonly used to signal a long option/flag and even using quotations causes an error so the correct command is to use `cat ./--spaces in this filename--`
-* 
-* `cat ./-` — `./` basically tells `cat` to check the current directory first then reads the filename `-`  *(Password omitted)*
+* it results to an error because `--` looks like a command-line option and is commonly used to signal a long option/flag and even using quotations causes an error so the correct command is to use `cat ./--spaces in this filename--`  *(Password omitted)*
