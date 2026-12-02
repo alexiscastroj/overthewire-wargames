@@ -12,7 +12,7 @@ The password for the next level is stored in the file data.txt and is the only l
 
 ##### ◈ EXECUTION
 
-* `ssh bandit7@bandit.labs.overthewire.org -p 2220`
+* `ssh bandit8@bandit.labs.overthewire.org -p 2220`
 
 * `ctrl` + `shift` + `v` copy paste the password
 
